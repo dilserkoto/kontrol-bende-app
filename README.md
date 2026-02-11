@@ -1,50 +1,56 @@
-# Welcome to your Expo app 👋
+# KontrolBende
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+KontrolBende is a proof-based routine and task verification mobile application built with React Native (Expo).
 
-## Get started
+It helps users eliminate daily uncertainty by confirming completed tasks with photo evidence and timestamps.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🧠 The Problem
 
-2. Start the app
+Many people experience recurring thoughts such as:
 
-   ```bash
-   npx expo start
-   ```
+- "Did I turn off the stove?"
+- "Did I lock the door?"
+- "Did I actually complete that task?"
 
-In the output, you'll find options to open the app in a
+This small doubt can create unnecessary mental stress.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+KontrolBende was built to solve exactly this problem.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🚀 Features
 
-When you're ready, run:
+- Create daily tasks and routines
+- Mark tasks as completed with photo proof
+- Automatic timestamp recording
+- View completed tasks anytime
+- Friendly notification reminders
+- Clean and calming user interface
 
-```bash
-npm run reset-project
-```
+---
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🛠 Tech Stack
 
-## Learn more
+- React Native (Expo)
+- JavaScript
+- Expo Notifications
+- Expo Camera
+- AsyncStorage (local state management)
+- File-based routing (Expo Router)
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 📦 APK Demo
 
-## Join the community
+Demo APK is available via Google Drive:
 
-Join our community of developers creating universal apps.
+[Download APK](PASTE_YOUR_DRIVE_LINK_HERE)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Android may show a warning about installing apps from unknown sources.  
+This is expected for test builds.
+
+---
+
+## 📂 Project Structure
